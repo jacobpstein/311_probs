@@ -1,21 +1,21 @@
 {
-  "raw rows": 7600146,
-  "after unique_key dedupe": 7600146,
-  "after double-submission collapse": 7337036,
-  "after created_date parse": 7337036,
-  "closed_status_null_closed_date_dropped": 9677,
-  "after closed-but-no-closed_date drop": 7327359,
-  "after negative-duration drop": 7325239,
-  "exact_zero_duration_dropped": 124384,
-  "after zero-duration drop": 7200855,
+  "raw rows": 7606001,
+  "after unique_key dedupe": 7606001,
+  "after double-submission collapse": 7343566,
+  "after created_date parse": 7343566,
+  "closed_status_null_closed_date_dropped": 9072,
+  "after closed-but-no-closed_date drop": 7334494,
+  "after negative-duration drop": 7332409,
+  "exact_zero_duration_dropped": 123806,
+  "after zero-duration drop": 7208603,
   "sub_minute_by_type_top": {
-    "Water Maintenance": 2968,
-    "Noise - Residential": 2715,
-    "Illegal Parking": 2705,
-    "Drug Activity": 870,
-    "Noise - Street/Sidewalk": 779
+    "Water Maintenance": 2989,
+    "Illegal Parking": 2728,
+    "Noise - Residential": 2707,
+    "Drug Activity": 868,
+    "Noise - Street/Sidewalk": 772
   },
-  "batch_closed_flagged": 137826,
-  "tract_assigned": 7080897,
-  "after geography filter": 7194790
+  "batch_closed_flagged": 138085,
+  "tract_assigned": 7088261,
+  "after geography filter": 7202500
 }
